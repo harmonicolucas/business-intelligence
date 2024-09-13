@@ -1,0 +1,3 @@
+# Diario
+
+- 2024-09-13: Calcular o ticket medio.
