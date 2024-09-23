@@ -5,3 +5,4 @@
 - 2024-09-20: Ordenar os meses.
 - 2024-09-21: Rever o total geral.
 - 2024-09-23: Conferir o arroz como produto principal.
+- 2024-09-23: Revisao do mesmo dia.
