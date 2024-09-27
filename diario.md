@@ -7,3 +7,4 @@
 - 2024-09-23: Conferir o arroz como produto principal.
 - 2024-09-23: Revisao do mesmo dia.
 - 2024-09-24: Ler a folha de vendas (24/09/2024).
+- 2024-09-27: Somar a receita de cada mes (27/09/2024).
