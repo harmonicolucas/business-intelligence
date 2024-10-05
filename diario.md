@@ -10,3 +10,4 @@
 - 2024-09-27: Somar a receita de cada mes (27/09/2024).
 - 2024-10-01: Encontrar o produto em destaque (01/10/2024).
 - 2024-10-03: Calcular o ticket medio (03/10/2024).
+- 2024-10-05: Acrescentar vendas de exemplo (05/10/2024).
