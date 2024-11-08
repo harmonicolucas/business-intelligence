@@ -24,3 +24,4 @@
 - 2024-11-02: Rever o total geral (02/11/2024).
 - 2024-11-05: Conferir o arroz como produto principal (05/11/2024).
 - 2024-11-05: Revisao do mesmo dia.
+- 2024-11-08: Ler a folha de vendas (08/11/2024).
