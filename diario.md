@@ -29,3 +29,4 @@
 - 2024-11-15: Encontrar o produto em destaque (15/11/2024).
 - 2024-11-17: Calcular o ticket medio (17/11/2024).
 - 2024-11-20: Acrescentar vendas de exemplo (20/11/2024).
+- 2024-11-22: Ordenar os meses (22/11/2024).
