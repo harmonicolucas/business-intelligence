@@ -33,3 +33,4 @@
 - 2024-11-23: Rever o total geral (23/11/2024).
 - 2024-11-27: Conferir o arroz como produto principal (27/11/2024).
 - 2024-11-27: Revisao do mesmo dia.
+- 2024-11-29: Ler a folha de vendas (29/11/2024).
