@@ -36,3 +36,4 @@
 - 2024-11-29: Ler a folha de vendas (29/11/2024).
 - 2024-12-01: Somar a receita de cada mes (01/12/2024).
 - 2024-12-06: Encontrar o produto em destaque (06/12/2024).
+- 2024-12-11: Calcular o ticket medio (11/12/2024).
