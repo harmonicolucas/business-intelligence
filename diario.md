@@ -39,3 +39,4 @@
 - 2024-12-11: Calcular o ticket medio (11/12/2024).
 - 2024-12-14: Acrescentar vendas de exemplo (14/12/2024).
 - 2024-12-20: Ordenar os meses (20/12/2024).
+- 2024-12-24: Rever o total geral (24/12/2024).
