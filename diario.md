@@ -41,3 +41,4 @@
 - 2024-12-20: Ordenar os meses (20/12/2024).
 - 2024-12-24: Rever o total geral (24/12/2024).
 - 2024-12-28: Conferir o arroz como produto principal (28/12/2024).
+- 2024-12-28: Revisao do mesmo dia.
