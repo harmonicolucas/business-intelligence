@@ -44,3 +44,4 @@
 - 2024-12-28: Revisao do mesmo dia.
 - 2025-01-05: Ler a folha de vendas (05/01/2025).
 - 2025-01-07: Somar a receita de cada mes (07/01/2025).
+- 2025-01-10: Encontrar o produto em destaque (10/01/2025).
