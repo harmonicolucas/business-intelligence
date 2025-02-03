@@ -50,3 +50,4 @@
 - 2025-01-29: Ordenar os meses (29/01/2025).
 - 2025-02-01: Rever o total geral (01/02/2025).
 - 2025-02-03: Conferir o arroz como produto principal (03/02/2025).
+- 2025-02-03: Revisao do mesmo dia.
