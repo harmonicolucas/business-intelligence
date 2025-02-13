@@ -52,3 +52,4 @@
 - 2025-02-03: Conferir o arroz como produto principal (03/02/2025).
 - 2025-02-03: Revisao do mesmo dia.
 - 2025-02-06: Ler a folha de vendas (06/02/2025).
+- 2025-02-13: Somar a receita de cada mes (13/02/2025).
