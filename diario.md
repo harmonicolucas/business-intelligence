@@ -54,3 +54,4 @@
 - 2025-02-06: Ler a folha de vendas (06/02/2025).
 - 2025-02-13: Somar a receita de cada mes (13/02/2025).
 - 2025-02-16: Encontrar o produto em destaque (16/02/2025).
+- 2025-02-19: Calcular o ticket medio (19/02/2025).
