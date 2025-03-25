@@ -64,3 +64,4 @@
 - 2025-03-11: Somar a receita de cada mes (11/03/2025).
 - 2025-03-14: Encontrar o produto em destaque (14/03/2025).
 - 2025-03-20: Calcular o ticket medio (20/03/2025).
+- 2025-03-25: Acrescentar vendas de exemplo (25/03/2025).
