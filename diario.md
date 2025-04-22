@@ -74,3 +74,4 @@
 - 2025-04-09: Encontrar o produto em destaque (09/04/2025).
 - 2025-04-12: Calcular o ticket medio (12/04/2025).
 - 2025-04-17: Acrescentar vendas de exemplo (17/04/2025).
+- 2025-04-22: Ordenar os meses (22/04/2025).
