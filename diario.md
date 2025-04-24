@@ -75,3 +75,4 @@
 - 2025-04-12: Calcular o ticket medio (12/04/2025).
 - 2025-04-17: Acrescentar vendas de exemplo (17/04/2025).
 - 2025-04-22: Ordenar os meses (22/04/2025).
+- 2025-04-24: Rever o total geral (24/04/2025).
