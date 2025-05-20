@@ -83,3 +83,4 @@
 - 2025-05-08: Encontrar o produto em destaque (08/05/2025).
 - 2025-05-11: Calcular o ticket medio (11/05/2025).
 - 2025-05-15: Acrescentar vendas de exemplo (15/05/2025).
+- 2025-05-20: Ordenar os meses (20/05/2025).
