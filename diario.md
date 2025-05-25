@@ -86,3 +86,4 @@
 - 2025-05-20: Ordenar os meses (20/05/2025).
 - 2025-05-23: Rever o total geral (23/05/2025).
 - 2025-05-25: Conferir o arroz como produto principal (25/05/2025).
+- 2025-05-25: Revisao do mesmo dia.
