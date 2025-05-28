@@ -87,3 +87,4 @@
 - 2025-05-23: Rever o total geral (23/05/2025).
 - 2025-05-25: Conferir o arroz como produto principal (25/05/2025).
 - 2025-05-25: Revisao do mesmo dia.
+- 2025-05-28: Ler a folha de vendas (28/05/2025).
