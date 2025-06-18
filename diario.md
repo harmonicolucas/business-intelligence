@@ -94,3 +94,4 @@
 - 2025-06-05: Acrescentar vendas de exemplo (05/06/2025).
 - 2025-06-10: Ordenar os meses (10/06/2025).
 - 2025-06-15: Rever o total geral (15/06/2025).
+- 2025-06-18: Conferir o arroz como produto principal (18/06/2025).
