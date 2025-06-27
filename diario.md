@@ -98,3 +98,4 @@
 - 2025-06-18: Revisao do mesmo dia.
 - 2025-06-20: Ler a folha de vendas (20/06/2025).
 - 2025-06-24: Somar a receita de cada mes (24/06/2025).
+- 2025-06-27: Encontrar o produto em destaque (27/06/2025).
