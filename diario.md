@@ -104,3 +104,4 @@
 - 2025-07-10: Ordenar os meses (10/07/2025).
 - 2025-07-15: Rever o total geral (15/07/2025).
 - 2025-07-16: Conferir o arroz como produto principal (16/07/2025).
+- 2025-07-16: Revisao do mesmo dia.
