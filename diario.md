@@ -108,3 +108,4 @@
 - 2025-07-18: Ler a folha de vendas (18/07/2025).
 - 2025-07-22: Somar a receita de cada mes (22/07/2025).
 - 2025-07-25: Encontrar o produto em destaque (25/07/2025).
+- 2025-07-27: Calcular o ticket medio (27/07/2025).
