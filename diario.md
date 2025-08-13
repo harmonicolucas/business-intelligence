@@ -114,3 +114,4 @@
 - 2025-08-04: Rever o total geral (04/08/2025).
 - 2025-08-07: Conferir o arroz como produto principal (07/08/2025).
 - 2025-08-07: Revisao do mesmo dia.
+- 2025-08-13: Ler a folha de vendas (13/08/2025).
