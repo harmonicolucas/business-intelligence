@@ -118,3 +118,4 @@
 - 2025-08-16: Somar a receita de cada mes (16/08/2025).
 - 2025-08-19: Encontrar o produto em destaque (19/08/2025).
 - 2025-08-22: Calcular o ticket medio (22/08/2025).
+- 2025-08-26: Acrescentar vendas de exemplo (26/08/2025).
