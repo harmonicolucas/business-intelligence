@@ -122,3 +122,4 @@
 - 2025-08-28: Ordenar os meses (28/08/2025).
 - 2025-09-02: Rever o total geral (02/09/2025).
 - 2025-09-05: Conferir o arroz como produto principal (05/09/2025).
+- 2025-09-05: Revisao do mesmo dia.
