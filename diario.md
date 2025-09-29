@@ -129,3 +129,4 @@
 - 2025-09-20: Calcular o ticket medio (20/09/2025).
 - 2025-09-23: Acrescentar vendas de exemplo (23/09/2025).
 - 2025-09-26: Ordenar os meses (26/09/2025).
+- 2025-09-29: Rever o total geral (29/09/2025).
