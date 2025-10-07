@@ -133,3 +133,4 @@
 - 2025-09-30: Conferir o arroz como produto principal (30/09/2025).
 - 2025-09-30: Revisao do mesmo dia.
 - 2025-10-02: Ler a folha de vendas (02/10/2025).
+- 2025-10-07: Somar a receita de cada mes (07/10/2025).
