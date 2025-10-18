@@ -135,3 +135,4 @@
 - 2025-10-02: Ler a folha de vendas (02/10/2025).
 - 2025-10-07: Somar a receita de cada mes (07/10/2025).
 - 2025-10-10: Encontrar o produto em destaque (10/10/2025).
+- 2025-10-18: Calcular o ticket medio (18/10/2025).
