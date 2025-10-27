@@ -137,3 +137,4 @@
 - 2025-10-10: Encontrar o produto em destaque (10/10/2025).
 - 2025-10-18: Calcular o ticket medio (18/10/2025).
 - 2025-10-23: Acrescentar vendas de exemplo (23/10/2025).
+- 2025-10-27: Ordenar os meses (27/10/2025).
