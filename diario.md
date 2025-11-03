@@ -139,3 +139,4 @@
 - 2025-10-23: Acrescentar vendas de exemplo (23/10/2025).
 - 2025-10-27: Ordenar os meses (27/10/2025).
 - 2025-10-29: Rever o total geral (29/10/2025).
+- 2025-11-03: Conferir o arroz como produto principal (03/11/2025).
