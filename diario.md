@@ -141,3 +141,4 @@
 - 2025-10-29: Rever o total geral (29/10/2025).
 - 2025-11-03: Conferir o arroz como produto principal (03/11/2025).
 - 2025-11-03: Revisao do mesmo dia.
+- 2025-11-06: Ler a folha de vendas (06/11/2025).
