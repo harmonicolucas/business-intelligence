@@ -143,3 +143,4 @@
 - 2025-11-03: Revisao do mesmo dia.
 - 2025-11-06: Ler a folha de vendas (06/11/2025).
 - 2025-11-11: Somar a receita de cada mes (11/11/2025).
+- 2025-11-17: Encontrar o produto em destaque (17/11/2025).
