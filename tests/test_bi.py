@@ -3,7 +3,7 @@ from pathlib import Path
 
 from bi import carregar, resumo
 
-CSV = Path(__file__).parent / "vendas.csv"
+CSV = Path(__file__).resolve().parents[1] / "dados" / "vendas.csv"
 
 
 class BiTeste(unittest.TestCase):
@@ -14,6 +14,7 @@ class BiTeste(unittest.TestCase):
         self.assertEqual(resultado["por_mes"][-1]["mes"], "2025-11")
         self.assertEqual(resultado["top_produto"]["nome"], "Arroz 25kg")
         self.assertEqual(len(resultado["por_mes"]), 15)
+        self.assertIsNotNone(resultado["crescimento"])
 
 
 if __name__ == "__main__":
